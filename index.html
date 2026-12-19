@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <title>ALONE. — Who TF Online?</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="ageGate" class="gate">
+    <div class="gate-card">
+      <div class="brand-mark">ALONE<span>.</span></div>
+      <p class="eyebrow">THE VIRTUAL KICKBACK</p>
+      <h1>WHO TF<br>ONLINE?</h1>
+      <p class="gate-copy">A place to talk your shit, laugh, chill, and meet people. No pressure. Just vibes.</p>
+      <label class="age-check"><input id="ageConfirm" type="checkbox"> I'm 21 or older</label>
+      <button id="enterBtn" class="primary-btn" disabled>LET ME IN</button>
+      <p class="fine-print">21+ community. This demo uses a self-confirmation checkbox only; it does not verify age.</p>
+    </div>
+  </main>
+
+  <div id="app" class="app hidden">
+    <header class="topbar">
+      <button class="wordmark" id="homeBtn" aria-label="ALONE home">ALONE<span>.</span></button>
+      <div class="top-actions">
+        <span class="online-pill"><i></i> <b id="onlineCount">0</b> around</span>
+        <button class="avatar" id="profileBtn" title="Your profile">JD</button>
+      </div>
+    </header>
+
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">THE GROUP CHAT NEVER SLEEPS</p>
+        <h1>WHAT YOU<br><em>ON?</em></h1>
+        <p>Pull up, find a room, and talk your shit.</p>
+      </div>
+      <div class="welcome-sticker">21+<small>ONLY</small></div>
+    </section>
+
+    <nav class="mode-tabs" aria-label="Chat modes">
+      <button class="mode active" data-mode="text"><span>💬</span> TEXT</button>
+      <button class="mode" data-mode="voice"><span>📞</span> VOICE</button>
+      <button class="mode" data-mode="video"><span>📹</span> VIDEO</button>
+    </nav>
+
+    <section class="section-head">
+      <div><p class="eyebrow">FIND YOUR PEOPLE</p><h2>THE LOBBY <span>🔥</span></h2></div>
+      <button id="randomBtn" class="outline-btn">SURPRISE ME ↗</button>
+    </section>
+
+    <section id="roomGrid" class="room-grid"></section>
+
+    <section class="chat-layout">
+      <div class="chat-main">
+        <div class="chat-heading">
+          <div><p class="eyebrow">YOU'RE IN</p><h2 id="roomTitle">The Cookout 🔥</h2></div>
+          <span class="room-count" id="roomCount">32 in here</span>
+        </div>
+        <div id="messages" class="messages" aria-live="polite"></div>
+        <form id="messageForm" class="composer">
+          <input id="messageInput" maxlength="500" placeholder="Say something..." autocomplete="off" aria-label="Message">
+          <button class="send-btn" type="submit" aria-label="Send message">➤</button>
+        </form>
+        <p class="demo-note">DEMO MODE · Messages stay on this device and are not sent to other people.</p>
+      </div>
+      <aside class="side-card">
+        <p class="eyebrow">THE VIBE</p>
+        <h3 id="modeTitle">Text chat</h3>
+        <p id="modeDescription">Jump in the conversation. Joke around, debate, or just listen.</p>
+        <div class="side-rule"></div>
+        <p class="eyebrow">ROOM RULES</p>
+        <ul>
+          <li>Keep it funny, not threatening.</li>
+          <li>Respect the block button.</li>
+          <li>No sharing private info.</li>
+          <li>No harassment or spam.</li>
+        </ul>
+        <button id="leaveRoomBtn" class="outline-btn full">LEAVE ROOM</button>
+      </aside>
+    </section>
+
+    <footer>ALONE. <span>Talk your shit. Keep it respectful.</span></footer>
+  </div>
+
+  <dialog id="profileDialog" class="profile-dialog">
+    <form method="dialog" class="dialog-close"><button aria-label="Close">✕</button></form>
+    <p class="eyebrow">YOUR PROFILE</p>
+    <h2>Who you is?</h2>
+    <label for="usernameInput">Display name</label>
+    <input id="usernameInput" maxlength="24" placeholder="Your name">
+    <label for="taglineInput">Your status</label>
+    <input id="taglineInput" maxlength="60" placeholder="Just cooling...">
+    <button id="saveProfileBtn" class="primary-btn">SAVE PROFILE</button>
+  </dialog>
+
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
