@@ -1,6 +1,6 @@
 // ALONE starter. Add your Supabase project URL and anon/publishable key below.
-const SUPABASE_URL = "YOUR_SUPABASE_URL";
-const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";
+const SUPABASE_URL = https://voosqqesckylroagcpzc.supabase.co/rest/v1/;
+const SUPABASE_ANON_KEY = sb_publishable_jl1_QtGq39ZyJlwDYZldlQ_2Rc0cP3G;
 const hasConfig = SUPABASE_URL.startsWith("https://") && !SUPABASE_URL.includes("YOUR_") && !SUPABASE_ANON_KEY.includes("YOUR_");
 const supabaseClient = hasConfig && window.supabase ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
 
